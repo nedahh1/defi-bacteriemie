@@ -1,0 +1,2 @@
+# Les notebooks contiennent du code Python : GitHub affiche "Python" comme langage du dépôt
+*.ipynb linguist-language=Python
