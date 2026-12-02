@@ -1,0 +1,15 @@
+# Données patients et prédictions (non redistribuées)
+*.csv
+*.csv.gz
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.env
+
+# Système
+.DS_Store
+Thumbs.db
