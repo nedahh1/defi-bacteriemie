@@ -7,7 +7,7 @@ Données : 11 753 patients avec suspicion de bactériémie, Hôpital général d
 Seulement **8 %** des hémocultures sont positives et 73 % des patients ont au moins une valeur
 manquante. Les données ne sont pas incluses, voir [`data/README.md`](data/README.md).
 
-Projet réalisé en groupe.
+Auteure : **Nedah ASAS**
 
 ## Contenu du dépôt
 
