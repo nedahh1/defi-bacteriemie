@@ -82,11 +82,11 @@ Super Learner (0,360).
 
 Sortie : `predictions_pytorch.csv` (`ID`, `pred`).
 
-## Reproduire
+## Consulter les notebooks
 
-```bash
-pip install -r requirements.txt
-```
+Les notebooks sont enregistrés avec leurs résultats : les tableaux, les graphiques et les scores
+s'affichent directement sur GitHub, sans rien exécuter.
 
-Place `bacteriemie.csv.gz` et `bacteriemie_test.csv.gz` à côté des notebooks, puis ouvre-les dans
-Jupyter ou Google Colab.
+Les données du défi ne sont pas partagées dans ce dépôt (voir [`data/README.md`](data/README.md)),
+donc les notebooks ne peuvent pas être réexécutés tels quels. Les bibliothèques utilisées sont
+listées dans [`requirements.txt`](requirements.txt).
